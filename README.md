@@ -7,6 +7,10 @@
 
 AsyncAPI-first service repository for the Arcadia Editions checkout contracts.
 
+The latest release is [`release/service-all/v0.3.0`](https://github.com/arcadia-editions/orders-checkout-api/tree/release/service-all/v0.3.0); the microservice was built from [`release/service-all/v0.2.0`](https://github.com/arcadia-editions/orders-checkout-api/tree/release/service-all/v0.2.0).
+
+The use cases, event models and business flow of its domain are in [orders-domain](https://github.com/arcadia-editions/orders-domain).
+
 ## Contents
 
 - [SUMMARY.md](./SUMMARY.md): bounded context description, scope, and main domain elements
